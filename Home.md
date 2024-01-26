@@ -1,0 +1,1 @@
+Software Developer Manual: https://download.brother.com/welcome/docp000771/cv_pth500p700e500_eng_raster_111.pdf
